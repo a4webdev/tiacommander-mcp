@@ -7,12 +7,12 @@
     "url": "https://github.com/a4webdev/tiacommander-mcp",
     "source": "github"
   },
-  "version": "3.46.0",
+  "version": "3.46.1",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/a4webdev/tiacommander-mcp/releases/download/v3.46.0/TiaCommander-v3.46.0.mcpb",
-      "fileSha256": "f2fc4399ee53caf08d222592a4e10e5488f97bae0f8550037947f030623ee73f",
+      "identifier": "https://github.com/a4webdev/tiacommander-mcp/releases/download/v3.46.1/TiaCommander-v3.46.1.mcpb",
+      "fileSha256": "99b4d210424e39e6838d342b1ef9cb7ca9a07218fcaa43047f39a0c89516f3c0",
       "transport": {
         "type": "stdio"
       }

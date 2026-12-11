@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Version** | 3.46.0 |
+| **Version** | 3.46.1 |
 | **Protocol** | MCP 2024-11-05 (stdio) |
 | **Runtime** | .NET Framework 4.8 |
 | **TIA Portal** | V17 – V20 (Openness API, tested on V19) |
 | **License** | Proprietary (free beta) |
 
-**New in this release:** know-how protection for PLC blocks, with passwords stored encrypted by Windows and a new *Block protection* tab in the Manager. Data types (UDTs) with nested Structs are now read and edited reliably, and nested members can be addressed by path. Names containing `/` work everywhere, and an ambiguous name is refused, never guessed. Devices inside device groups are found by every tool. Comments and texts are written in the project's editing language. Every block, data type, tag, watch-table and text-list edit is checked after it lands and put back if it doesn't match. See `CHANGELOG.md` for the full list.
+**New in this release:** **v3.46.1 fixes v3.46.0 not starting from 4 December 2026. If you use v3.46.0, please update.** Also in v3.46: know-how protection for PLC blocks, with passwords stored encrypted by Windows and a new *Block protection* tab in the Manager. Data types (UDTs) with nested Structs are now read and edited reliably, and nested members can be addressed by path. Names containing `/` work everywhere, and an ambiguous name is refused, never guessed. Devices inside device groups are found by every tool. Comments and texts are written in the project's editing language. Every block, data type, tag, watch-table and text-list edit is checked after it lands and put back if it doesn't match. See `CHANGELOG.md` for the full list.
 
 *\*V17 through V20 are supported for project work. V16 and older are detected and refused with a clear message. Only V19 is fully tested; the others are expected to work as TIA Portal maintains backward-compatible Openness APIs across versions.*
 
@@ -50,7 +50,7 @@ TiaCommander is an MCP server that connects AI assistants to Siemens TIA Portal 
 ## What's in the download?
 
 ```
-TiaCommander-v3.46.0-portable/
+TiaCommander-v3.46.1-portable/
 ├── bridge/                              ← Live PLC data helper (S7CommPlus / TLS)
 │   ├── libcrypto-3-x64.dll
 │   ├── libssl-3-x64.dll

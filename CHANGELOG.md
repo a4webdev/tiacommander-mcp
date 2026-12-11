@@ -2,6 +2,9 @@
 
 All notable changes to TiaCommander are documented here.
 
+## v3.46.1 (11-12-2026)
+- **Fixed: v3.46.0 stopped starting on 4 December 2026.** Every start, in the Manager and as an MCP server, failed at once with an error about an "unregistered version" that "won't further work". The v3.46.0 download was built incorrectly, so every copy stopped working 14 days after it was built. v3.46.1 has the same features as v3.46.0, built correctly. Your licence, settings and stored passwords are not affected: replace the program files with this version and start it as before.
+
 ## v3.46.0 (19-11-2026)
 Highlights since the last public release (v3.42.0); every change is listed under its own version below.
 - **New: know-how protection for PLC blocks.** Protect and unprotect blocks, with passwords stored encrypted by Windows on this PC and a new Block protection tab in the Manager. Tools refuse to change a protected block or data type before anything is touched.
